@@ -1,0 +1,29 @@
+name: Idea or request
+description: Suggest something new or a change to what exists
+title: "[Idea] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem, before the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you change?
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Related work
+      description: Papers, projects or earlier attempts, with links.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can write the code
+        - label: I can test it on my machine

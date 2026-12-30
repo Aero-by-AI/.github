@@ -1,0 +1,54 @@
+name: Bug report
+description: Something does not work as it should
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Remove keys, passwords and personal paths before you paste anything here.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it
+      description: The exact commands or clicks, in order.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Full error text or log
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Project version or commit
+      placeholder: for example 725032b
+  - type: input
+    id: model
+    attributes:
+      label: Model file and quantization
+      description: Leave empty if no model is involved.
+      placeholder: for example Qwen3-4B, Q4_K_M
+  - type: input
+    id: engine
+    attributes:
+      label: Engine and version
+      description: Leave empty if no engine is involved.
+      placeholder: Demiurge, gufo or llama.cpp, and the version
+  - type: input
+    id: machine
+    attributes:
+      label: Machine
+      placeholder: System, processor, graphics card, RAM and VRAM
+    validations:
+      required: true
